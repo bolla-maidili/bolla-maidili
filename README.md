@@ -1,16 +1,42 @@
-## Hi there 👋
+👋 Hi, I'm Maidili!
 
-<!--
-**bolla-maidili/bolla-maidili** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student | Aspiring IT Professional
 
-Here are some ideas to get you started:
+💻 Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- 🎓 Pursuing Bachelor of Computer Applications (BCA).
+- 💡 Interested in Software Development and Technology.
+- 🌱 Currently learning Python, Git and GitHub.
+- 🎯 Passionate about learning new technologies.
+- 🚀 Working on my programming projects.
+
+🛠️ Skills
+
+- Python
+- HTML
+- CSS
+- SQL
+- MS Excel
+- Git & GitHub
+
+📚 Education
+
+Bachelor of Computer Applications (BCA)
+
+💻 My Projects
+
+- My First Python Project
+
+🎯 Career Goal
+
+To become a skilled IT professional and build innovative software solutions.
+
+📫 Connect With Me
+
+GitHub: @bolla-maidili
+
+---
+
+⭐ Thanks for visiting my profile!
